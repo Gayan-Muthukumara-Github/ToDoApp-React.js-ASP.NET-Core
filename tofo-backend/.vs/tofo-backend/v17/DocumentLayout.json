@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Gayan\\GIT\\ToDoApp\\tofo-backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F135FA2-5E24-4DD8-A3BC-7FA77CD8DB64}|tofo-backend\\tofo-backend.csproj|e:\\gayan\\git\\todoapp\\tofo-backend\\tofo-backend\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F135FA2-5E24-4DD8-A3BC-7FA77CD8DB64}|tofo-backend\\tofo-backend.csproj|solutionrelative:tofo-backend\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F135FA2-5E24-4DD8-A3BC-7FA77CD8DB64}|tofo-backend\\tofo-backend.csproj|e:\\gayan\\git\\todoapp\\tofo-backend\\tofo-backend\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F135FA2-5E24-4DD8-A3BC-7FA77CD8DB64}|tofo-backend\\tofo-backend.csproj|solutionrelative:tofo-backend\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F135FA2-5E24-4DD8-A3BC-7FA77CD8DB64}|tofo-backend\\tofo-backend.csproj|e:\\gayan\\git\\todoapp\\tofo-backend\\tofo-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F135FA2-5E24-4DD8-A3BC-7FA77CD8DB64}|tofo-backend\\tofo-backend.csproj|solutionrelative:tofo-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F135FA2-5E24-4DD8-A3BC-7FA77CD8DB64}|tofo-backend\\tofo-backend.csproj|e:\\gayan\\git\\todoapp\\tofo-backend\\tofo-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9F135FA2-5E24-4DD8-A3BC-7FA77CD8DB64}|tofo-backend\\tofo-backend.csproj|solutionrelative:tofo-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F135FA2-5E24-4DD8-A3BC-7FA77CD8DB64}|tofo-backend\\tofo-backend.csproj|e:\\gayan\\git\\todoapp\\tofo-backend\\tofo-backend\\models\\todocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F135FA2-5E24-4DD8-A3BC-7FA77CD8DB64}|tofo-backend\\tofo-backend.csproj|solutionrelative:tofo-backend\\models\\todocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Gayan\\GIT\\ToDoApp\\tofo-backend\\tofo-backend\\appsettings.json",
+              "RelativeDocumentMoniker": "tofo-backend\\appsettings.json",
+              "ToolTip": "E:\\Gayan\\GIT\\ToDoApp\\tofo-backend\\tofo-backend\\appsettings.json",
+              "RelativeToolTip": "tofo-backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-20T23:25:59.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Gayan\\GIT\\ToDoApp\\tofo-backend\\tofo-backend\\Program.cs",
+              "RelativeDocumentMoniker": "tofo-backend\\Program.cs",
+              "ToolTip": "E:\\Gayan\\GIT\\ToDoApp\\tofo-backend\\tofo-backend\\Program.cs",
+              "RelativeToolTip": "tofo-backend\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwCcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T23:24:27.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TodoController.cs",
+              "DocumentMoniker": "E:\\Gayan\\GIT\\ToDoApp\\tofo-backend\\tofo-backend\\Controllers\\TodoController.cs",
+              "RelativeDocumentMoniker": "tofo-backend\\Controllers\\TodoController.cs",
+              "ToolTip": "E:\\Gayan\\GIT\\ToDoApp\\tofo-backend\\tofo-backend\\Controllers\\TodoController.cs",
+              "RelativeToolTip": "tofo-backend\\Controllers\\TodoController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T23:23:19.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TodoContext.cs",
+              "DocumentMoniker": "E:\\Gayan\\GIT\\ToDoApp\\tofo-backend\\tofo-backend\\Models\\TodoContext.cs",
+              "RelativeDocumentMoniker": "tofo-backend\\Models\\TodoContext.cs",
+              "ToolTip": "E:\\Gayan\\GIT\\ToDoApp\\tofo-backend\\tofo-backend\\Models\\TodoContext.cs",
+              "RelativeToolTip": "tofo-backend\\Models\\TodoContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T23:19:55.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "E:\\Gayan\\GIT\\ToDoApp\\tofo-backend\\tofo-backend\\Models\\TodoItem.cs",
+              "RelativeDocumentMoniker": "tofo-backend\\Models\\TodoItem.cs",
+              "ToolTip": "E:\\Gayan\\GIT\\ToDoApp\\tofo-backend\\tofo-backend\\Models\\TodoItem.cs",
+              "RelativeToolTip": "tofo-backend\\Models\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T23:19:32.425Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
